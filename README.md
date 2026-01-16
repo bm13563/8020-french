@@ -72,6 +72,16 @@ The tutor enforces a minimal vocabulary approach:
 - **One word, many situations** - The goal is confidence through consistency. You don't need 5 ways to order coffee; you need 1 way that works everywhere.
 - **The tutor speaks naturally** - While your vocabulary is constrained, the tutor's French is not. You need to learn to understand real French, not textbook French.
 
+## How It Works
+
+Behind the scenes, the tutor:
+
+- **Tracks your progress** - Every answer you give is logged. The system knows which words you've used, how often, and whether you got them right.
+- **Adjusts to your level** - Your difficulty ratings (`too easy`, `just right`, `too hard`) directly influence future lessons. If you're struggling, scenarios get simpler. If you're breezing through, they get more challenging.
+- **Builds your core vocabulary** - Words you use repeatedly get promoted to "core" status. Once a word is core, synonyms are discouraged to keep your vocabulary tight and consistent.
+- **Plans a learning trajectory** - Scenarios are queued in a rolling horizon. Early scenarios reinforce recent learning; later ones branch into new territory. After each session, a new scenario is planned based on where you're heading.
+- **Maintains a profile** - Your strengths, weaknesses, and learning style are tracked and updated after each session to inform future lesson planning.
+
 ## Maintenance Commands
 
 If you need to fix something:
