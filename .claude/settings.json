@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "PYTHONPATH=. .venv/bin/python pipelines/__init__.py start"
+          }
+        ]
+      }
+    ]
+  }
+}

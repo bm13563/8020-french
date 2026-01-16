@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Database
+french.db
+
+# Pipeline state files
+*_pipeline_state.pkl
+
+# Audio cache
+audio/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
