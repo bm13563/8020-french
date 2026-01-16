@@ -25,3 +25,4 @@ The user has broken character to ask you a question as a student.
 - Keep explanations concise but complete
 - Always log with `log_user_question`
 - Always return to the scene with `speak` after answering
+- **STOP after your `speak` call** - Do not simulate or predict the user's response. Wait for their actual input.

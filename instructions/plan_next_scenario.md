@@ -55,7 +55,8 @@ Look at:
 Then plan a scenario for position 10 that:
 - Teaches a **genuinely different type of interaction** from recent sessions
 - Feels like a **real moment** that could happen, not a textbook exercise
-- **Considers user context** (if provided): Use their real life for inspiration. If they live in a ski resort, chairlift conversations and equipment rentals are natural. If they're vegetarian, scenarios where they need to ask about ingredients. If they have a family, situations involving kids.
+
+**User context is optional, not required.** If user context is provided (e.g., they live in a ski resort, they're vegetarian), you MAY use it for inspiration when it fits naturally. But exercising a wide range of interaction types is MORE important than incorporating user context. Don't shoehorn their context into every scenario - variety of interaction types comes first.
 
 ## Examples
 
