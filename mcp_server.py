@@ -5,6 +5,7 @@ from pipelines.base import Pipeline
 from tools.start_session import start_session
 from tools.plan_lesson import plan_lesson
 from tools.choose_words import choose_words
+from tools.review_words import review_words
 from tools.speak import speak
 from tools.record_answer import record_answer
 from tools.log_session import log_session
@@ -106,6 +107,30 @@ TOOLS = {
                 }
             },
             "required": ["vocabulary", "phrases", "notes"]
+        }
+    },
+    "review_words": {
+        "function": review_words,
+        "description": "Review vocabulary selection for 8020 compliance",
+        "pipeline": "learn",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "approved": {
+                    "type": "boolean",
+                    "description": "True if vocabulary passes review, False if it needs revision"
+                },
+                "violations": {
+                    "type": "array",
+                    "description": "List of specific violations found (if not approved)",
+                    "items": {"type": "string"}
+                },
+                "feedback": {
+                    "type": "string",
+                    "description": "Specific feedback for fixing the issues"
+                }
+            },
+            "required": ["approved"]
         }
     },
     "speak": {

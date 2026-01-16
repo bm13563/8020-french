@@ -1,5 +1,9 @@
 Translate the English lesson plan into French vocabulary. Your job is to select the exact French words and phrases the user will learn and practice in this lesson.
 
+## Review Feedback
+
+If there is `previous_review_feedback` in your data, your previous vocabulary selection was REJECTED. You MUST address the feedback before resubmitting. Read the feedback carefully and fix the specific issues mentioned.
+
 ## Your Goal
 
 Choose the **absolute minimum** set of French words needed to complete the three scenes.

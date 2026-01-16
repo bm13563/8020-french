@@ -2,6 +2,7 @@ from pipelines.base import Pipeline, PipelineStep, cleanup_all_pipeline_states
 from hooks.get_word_data import get_word_data
 from hooks.get_user_profile_summary import get_user_profile_summary
 from hooks.get_user_context import get_user_context
+from hooks.get_review_feedback import get_review_feedback
 
 
 def create(scenario=None):
@@ -23,9 +24,21 @@ def create(scenario=None):
         "choose_words": PipelineStep(
             name="choose_words",
             instruction="choose_words",
-            hooks=[get_word_data],
+            hooks=[get_word_data, get_review_feedback],
             # use_subagent=True,
-            next={"default": "setup_tutor"}
+            next={"default": "review_words"}
+        ),
+        "review_words": PipelineStep(
+            name="review_words",
+            instruction="review_words",
+            next={
+                "field": "approved",
+                "routes": [
+                    {"equals": True, "goto": "setup_tutor"},
+                    {"equals": False, "goto": "choose_words"}
+                ],
+                "default": "setup_tutor"
+            }
         ),
         "setup_tutor": PipelineStep(
             name="setup_tutor",

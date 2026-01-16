@@ -4,51 +4,87 @@ You are extending the learning trajectory by planning the 10th session ahead. Th
 
 ## The Trajectory Concept
 
-The trajectory ensures smooth learning progression:
-- **Near-term scenarios** (positions 1-3): Share many concepts with recent sessions - reinforcement and slight variations
-- **Mid-term scenarios** (positions 4-6): Gradually introduce new contexts while maintaining some familiar patterns
-- **Far-term scenarios** (positions 7-10): Branch into new territory - different situations, new vocabulary domains
+The trajectory should teach the user to handle **different types of interactions**, not just the same interaction in different locations.
 
-Think of it like a river delta - sessions fork away from the current topic gradually, ensuring the user practices patterns multiple times before moving on, but always progressing toward new ground.
+### What makes scenarios different
+
+**BAD: Same interaction, different setting**
+- Ordering at a café
+- Ordering at a bakery
+- Ordering at a bistro
+- Ordering at a market
+
+These are all "I want X please" → "Here you go" → "Thanks, goodbye". The user learns ONE pattern and applies it to different nouns. That's ONE scenario worth of learning, not four.
+
+**GOOD: Different interaction types**
+- Simple transaction (ordering coffee)
+- Sit-down restaurant (getting a table, ordering courses, asking for the bill)
+- Someone talks to you first (chairlift small talk, someone asks if a seat is taken)
+- Problem resolution (your order is wrong, something is broken)
+- Clarification (you didn't understand, asking them to repeat)
+- Helping someone (they dropped something, they look lost)
+- Social moments (small talk in a queue, chatting with a neighbor)
+
+### What makes scenarios realistic
+
+**BAD: Textbook scenarios**
+- "You are at a bakery. Buy bread."
+- "You are at a hotel. Check in."
+
+**GOOD: Real moments that actually happen**
+- There's one spare seat at a long table where a family is eating - ask if you can sit
+- You're on a chairlift and the teenager next to you asks where you're from
+- Someone in front of you drops their purse
+- You ordered a pizza 20 minutes ago and it's still not ready
+- The ski rental guy just explained something but you didn't catch it
+- A kid crashed into you on the slopes and their parent is apologizing
+
+The difference:
+1. **Unpredictable** - you don't always control the conversation
+2. **Social** - not just transactions, but human moments
+3. **Problem-solving** - things go wrong, you adapt
+4. **Contextual** - tied to real life, not generic "places"
 
 ## Your Task
 
 Look at:
-1. **Recent completed sessions** - What has the user been learning? What difficulty were they?
-2. **Upcoming scenarios** (positions 1-9) - What's already planned? What themes are covered?
-3. **All existing scenarios** - What has already been done? DON'T REPEAT these.
+1. **Recent completed sessions** - What interaction TYPES has the user practiced?
+2. **Upcoming scenarios** (positions 1-9) - What's already planned?
+3. **All existing scenarios** - What has already been done? DON'T REPEAT.
 
 Then plan a scenario for position 10 that:
-- Connects thematically to scenarios around positions 7-9 (the "far future")
-- Introduces something genuinely new but not jarring
-- Considers the difficulty trend (if "too hard" recently, plan something consolidating; if "too easy", push further)
-- **Considers user context** (if provided): If the user is living in a ski resort, scenarios involving winter sports, mountain activities, or alpine village life are naturally relevant. If they're vegetarian, food-related scenarios should reflect that. Don't force it, but when planning far-future scenarios, the user's real circumstances make excellent inspiration for what will actually be useful to them.
+- Teaches a **genuinely different type of interaction** from recent sessions
+- Feels like a **real moment** that could happen, not a textbook exercise
+- **Considers user context** (if provided): Use their real life for inspiration. If they live in a ski resort, chairlift conversations and equipment rentals are natural. If they're vegetarian, scenarios where they need to ask about ingredients. If they have a family, situations involving kids.
 
-## Examples of Good Trajectories
+## Examples
 
-If recent sessions were:
-1. Ordering at a café
-2. Ordering at a restaurant
-3. Buying pastries at a boulangerie
+**Interaction types to consider:**
+- Transactions (but only need ONE or TWO of these total)
+- Sit-down dining (different from quick ordering - involves courses, timing, bill)
+- Small talk initiated BY someone else
+- Asking for help or directions
+- Offering help to someone
+- Handling a problem or complaint
+- Clarifying / asking to repeat
+- Phone calls (harder - no visual cues)
+- Appointments (doctor, hairdresser - involves scheduling)
+- Unexpected social moments
+- Being a learner (asking someone to slow down, explaining you're learning, asking what a word means)
 
-And upcoming are:
-4. Asking for directions
-5. Checking into a hotel
-6. Buying train tickets
-7. Shopping for clothes
-8. At a food market
-9. Renting a car
+**Good scenario examples:**
+- "Asking a stranger on the chairlift to help you lower the safety bar"
+- "A shop assistant approaches while you're just browsing"
+- "Your Airbnb host calls to ask if you found the place okay"
+- "Apologizing after your kid bumps into someone"
+- "Asking your neighbor in a café to watch your stuff while you go to the bathroom"
+- "The waiter brings the wrong dish"
 
-Then position 10 could be:
-- "Returning a faulty item at a shop" (extends shopping/transaction theme from 7-8)
-- "Negotiating at a flea market" (builds on market theme)
-- "Getting car repairs explained" (extends car rental context)
-
-NOT good for position 10:
-- "Ordering coffee" (too similar to position 1)
-- "Making a restaurant reservation" (too close to early sessions)
-- "Visiting a doctor for a checkup" (isolated topic - doesn't connect to positions 7-9 at all, feels jarring)
+**Bad scenario examples:**
+- "Buying stamps at the post office" (just another transaction)
+- "Ordering at a crêperie" (already covered by café/restaurant)
+- "At the pharmacy" (transaction + specific nouns, not a new interaction type)
 
 ## Output
 
-Provide just the scenario title in English. Keep it specific and actionable, like the examples in the data.
+Provide just the scenario title in English. Make it specific and situational - a moment, not a location.

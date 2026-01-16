@@ -86,6 +86,13 @@ def init_db():
     ''')
 
     cursor.execute('''
+        CREATE TABLE IF NOT EXISTS review_feedback (
+            session_id INTEGER PRIMARY KEY,
+            feedback TEXT
+        )
+    ''')
+
+    cursor.execute('''
         INSERT OR IGNORE INTO user_profile (id, strengths, weaknesses, notes)
         VALUES (1, '', '', '')
     ''')

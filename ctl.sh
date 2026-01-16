@@ -34,16 +34,20 @@ count = cursor.fetchone()[0]
 
 if count == 0:
     scenarios = [
-        'Ordering a coffee and croissant at a Parisian café',
-        'Buying bread and pastries at a boulangerie',
-        'Ordering lunch at a casual bistro',
-        'Buying a newspaper and snacks at a tabac',
-        'Ordering at a food market stall',
-        'Paying for items at a supermarket checkout',
-        'Buying a metro ticket from the machine',
-        'Asking for directions to the train station',
-        'Buying a train ticket at the SNCF counter',
-        'Checking into a hotel and asking about amenities'
+        # 1-3: Foundation - you initiate, controlled exchanges
+        'Ordering a coffee and croissant at a café',
+        'A sit-down meal at a restaurant - getting a table, ordering, and paying',
+        'Asking if a seat is free at a table where others are sitting',
+        # 4: Being a learner - essential survival skill
+        'Someone is talking too fast and you need to explain you are learning French',
+        # 5-7: Someone else initiates, you respond
+        'A stranger on the train asks where you are from',
+        'A shop assistant approaches while you are just browsing',
+        'Your neighbor in the queue starts chatting about the weather',
+        # 8-10: Problems and complications
+        'The waiter brings you the wrong dish',
+        'Your takeaway order is taking forever and you want to check on it',
+        'Someone gives you directions but you did not catch all of it',
     ]
     for scenario in scenarios:
         cursor.execute('INSERT INTO scenarios (scenario_english) VALUES (?)', (scenario,))
@@ -64,16 +68,20 @@ conn.close()
 from db import get_connection
 
 scenarios = [
-    'Ordering a coffee and croissant at a Parisian café',
-    'Buying bread and pastries at a boulangerie',
-    'Ordering lunch at a casual bistro',
-    'Buying a newspaper and snacks at a tabac',
-    'Ordering at a food market stall',
-    'Paying for items at a supermarket checkout',
-    'Buying a metro ticket from the machine',
-    'Asking for directions to the train station',
-    'Buying a train ticket at the SNCF counter',
-    'Checking into a hotel and asking about amenities'
+    # 1-3: Foundation - you initiate, controlled exchanges
+    'Ordering a coffee and croissant at a café',
+    'A sit-down meal at a restaurant - getting a table, ordering, and paying',
+    'Asking if a seat is free at a table where others are sitting',
+    # 4: Being a learner - essential survival skill
+    'Someone is talking too fast and you need to explain you are learning French',
+    # 5-7: Someone else initiates, you respond
+    'A stranger on the train asks where you are from',
+    'A shop assistant approaches while you are just browsing',
+    'Your neighbor in the queue starts chatting about the weather',
+    # 8-10: Problems and complications
+    'The waiter brings you the wrong dish',
+    'Your takeaway order is taking forever and you want to check on it',
+    'Someone gives you directions but you did not catch all of it',
 ]
 
 conn = get_connection()
