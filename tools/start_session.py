@@ -43,7 +43,7 @@ def start_session(scenario: Optional[str] = None) -> dict:
         FROM sessions
         WHERE session_id != ?
         ORDER BY session_id DESC
-        LIMIT 10
+        LIMIT 3
     ''', (session_id,))
     sessions_rows = cursor.fetchall()
 

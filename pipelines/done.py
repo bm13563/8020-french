@@ -5,6 +5,7 @@ from hooks.get_trajectory_data import get_trajectory_data
 from hooks.get_user_profile import get_user_profile
 from hooks.get_user_questions import get_user_questions
 from hooks.get_user_context import get_user_context
+from hooks.get_session_recap_data import get_session_recap_data
 
 
 def create(difficulty=None):
@@ -33,6 +34,17 @@ def create(difficulty=None):
             name="plan_next_scenario",
             instruction="plan_next_scenario",
             hooks=[get_trajectory_data, get_user_context],
+            next={"default": "write_session_recap"}
+        ),
+        "write_session_recap": PipelineStep(
+            name="write_session_recap",
+            instruction="write_session_recap",
+            hooks=[get_session_recap_data],
+            next={"default": "write_dictionary"}
+        ),
+        "write_dictionary": PipelineStep(
+            name="write_dictionary",
+            instruction="write_dictionary",
             next={"default": None}
         ),
     }

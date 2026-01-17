@@ -92,19 +92,42 @@ Only use these three conjugations:
 
 This covers 95% of real-world usage with half the cognitive load. Never introduce tu, nous, ils/elles conjugations.
 
+## Critical: User Must Be Able to Answer
+
+For each scene, ask: **"What will the user need to SAY to complete this scene?"**
+
+The vocabulary and phrases you select MUST include everything the user needs to produce. Don't assume they can figure it out.
+
+### Common Mistakes to Avoid
+
+1. **Missing response nouns**: If a scene involves asking about cheese, the user needs to know "le fromage" - they can't just point when responding verbally.
+
+2. **Missing key verbs**: If a scene requires saying "I'm just looking", the user needs "je regarde" - don't skip it because "the tutor will understand gestures".
+
+3. **Forgetting question/answer pairs**: If you expect the user to answer "Where are you from?", they need "je suis de..." or "je suis anglais" in their vocabulary.
+
+### The Teaching Contract
+
+Every phrase in the `phrases` list is a promise: "The user will be taught this phrase in the introduction and can be expected to use it in the scene."
+
+If a phrase isn't in the list, the tutor won't teach it, and the user will be stuck.
+
 ## Output Format
 
 Call the `choose_words` tool with:
 
-1. **vocabulary**: The French words/phrases for this lesson, grouped by concept. For each word include:
+1. **vocabulary**: The French words/phrases for this lesson. For each word include:
    - The French word/phrase
    - The English meaning
    - Whether it's a core word, existing word, or new word
    - For verbs: the three conjugations (je, vous, il/elle/on)
 
-2. **phrases**: Key phrases the user should learn to say, mapped to the scenes where they'll use them
+2. **phrases**: Key phrases the user will need to SAY in each scene. This is CRITICAL - these are what the tutor will teach in the introduction. Map each phrase to:
+   - The scene number where it's used
+   - The concepts it demonstrates
+   - Include ALL phrases the user might need, not just the "main" ones
 
-3. **notes**: Any teaching notes - things to watch out for, common mistakes, pronunciation tips
+3. **notes**: Teaching notes for the tutor - things to emphasize, common mistakes, pronunciation tips
 
 ## Example
 

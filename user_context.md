@@ -14,4 +14,3 @@ Add personal details here that the tutor can use to personalize lessons. The les
 
 ## My Context
 
-(Add your details here)

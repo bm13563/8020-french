@@ -13,6 +13,8 @@ from tools.promote_to_core import promote_to_core
 from tools.update_user_profile import update_user_profile
 from tools.plan_next_scenario import plan_next_scenario
 from tools.log_user_question import log_user_question
+from tools.write_session_recap import write_session_recap
+from tools.write_dictionary import write_dictionary
 
 
 # Tool registry: name -> {function, description, inputSchema, pipeline}
@@ -275,6 +277,30 @@ TOOLS = {
                 }
             },
             "required": ["user_question", "agent_answer"]
+        }
+    },
+    "write_session_recap": {
+        "function": write_session_recap,
+        "description": "Write a session recap to a markdown file in the lessons folder.",
+        "pipeline": "done",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "recap_markdown": {
+                    "type": "string",
+                    "description": "The markdown content for the session recap"
+                }
+            },
+            "required": ["recap_markdown"]
+        }
+    },
+    "write_dictionary": {
+        "function": write_dictionary,
+        "description": "Write the full dictionary and core words to markdown files in the lessons folder.",
+        "pipeline": "done",
+        "inputSchema": {
+            "type": "object",
+            "properties": {}
         }
     }
 }

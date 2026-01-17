@@ -24,21 +24,24 @@ If you find near-synonyms, REJECT and specify which to remove.
 
 ### 2. Noun Check
 
-Nouns are useful, but apply these principles:
+Nouns need balance - don't bloat vocabulary, but don't leave the user unable to respond.
 
-**Prefer core/universal nouns over scene-specific ones:**
-- `le fromage` (cheese) - useful everywhere, good to learn
-- `les courgettes de Nice farcies au fromage de chèvre` - too specific, tutor can provide
+**Include nouns that the user needs to SAY:**
+- If a scene requires asking for "the cheese", they need `le fromage`
+- If they need to say "a table for two", they need `une table`
+- Core/reusable nouns are good investments
+
+**Exclude highly specific nouns the tutor provides:**
+- `les courgettes de Nice farcies au fromage de chèvre` - too specific, tutor says this
+- Varieties of items (types of wine, cheese, bread) - the tutor introduces these, user can point
 
 **Keep the count reasonable:**
-- 2-3 new nouns per lesson is fine
-- 6+ new nouns is probably too many - the user can point and say `ça` for extras
+- 2-4 new nouns per lesson is fine if they're reusable
+- 6+ new nouns is probably too many
 
-**Remember the pointing option:**
-- The user can always point and say `je voudrais ça`
-- So nouns are helpful but not strictly required for every item in a scene
-
-If you see 5+ new nouns that are all scene-specific (varieties of olives, specific vegetables, etc.), suggest keeping only the most universally useful ones.
+**The pointing option has limits:**
+- `je voudrais ça` works when pointing at a physical object
+- It does NOT work for abstract nouns the user must name (asking for "the bill", "a table", "the pharmacy")
 
 ### 3. Could-Use-Existing Check
 
@@ -64,6 +67,27 @@ The user rated recent sessions "too easy"? That does NOT mean add more vocabular
 ### 5. Core Word Respect Check
 
 Are all core words being used where appropriate? The vocabulary should lean heavily on core words, with new words filling genuine gaps only.
+
+### 6. Scene Completeness Check (CRITICAL)
+
+For each scene, verify: **Can the user actually complete this scene with the provided phrases?**
+
+Look at each scene's situation and goal. Ask:
+- What questions might the tutor ask?
+- What will the user need to SAY in response?
+- Are those responses covered in the phrases list?
+
+**Examples of violations:**
+- Scene asks user to say "I'm just browsing" but `je regarde` isn't in phrases
+- Scene asks about user's origin but `je suis de...` or `je suis anglais` isn't in phrases
+- Scene involves declining help but `non merci` isn't in phrases
+
+**Important**: The pointing option (`je voudrais ça`) only works for OBJECTS. It doesn't work for:
+- Verbs ("I'm looking" - can't point at an action)
+- Adjectives ("it's good" - can't point at a quality)
+- Responses to questions ("Where are you from?" - can't point)
+
+If the phrases list is incomplete for a scene, REJECT and specify what's missing.
 
 ## Output
 

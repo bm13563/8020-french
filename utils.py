@@ -34,3 +34,21 @@ def get_current_session() -> Optional[int]:
     conn.close()
 
     return row[0] if row else None
+
+
+def get_last_completed_session() -> Optional[int]:
+    """Get the most recently completed session ID."""
+    from db import get_connection
+
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    cursor.execute('''
+        SELECT session_id FROM sessions
+        WHERE completed_at IS NOT NULL
+        ORDER BY completed_at DESC LIMIT 1
+    ''')
+    row = cursor.fetchone()
+    conn.close()
+
+    return row[0] if row else None
